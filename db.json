@@ -1,0 +1,310 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "Magic Performance Guide",
+      "author": "Niteesh",
+      "price": 499,
+      "category": "Magic",
+      "image": "https://pngimg.com/uploads/book/book_PNG2111.png",
+      "stock": 10,
+      "rating": 4.8
+    },
+    {
+      "id": "2",
+      "title": "Illusion Secrets",
+      "author": "David Blaine",
+      "price": 699,
+      "category": "Illusion",
+      "image": "https://pngimg.com/uploads/book/book_PNG51090.png",
+      "stock": 15,
+      "rating": 4.9
+    },
+    {
+      "id": "3",
+      "title": "Street Magic Tricks",
+      "author": "Dynamo",
+      "price": 599,
+      "category": "Street Magic",
+      "image": "https://pngimg.com/uploads/book/book_PNG2116.png",
+      "stock": 12,
+      "rating": 4.7
+    },
+    {
+      "id": "4",
+      "title": "Mentalism Master",
+      "author": "Derren Brown",
+      "price": 899,
+      "category": "Mentalism",
+      "image": "https://pngimg.com/uploads/book/book_PNG51084.png",
+      "stock": 8,
+      "rating": 5
+    },
+    {
+      "id": "5",
+      "title": "Kids Magic Show",
+      "author": "Junior Magic",
+      "price": 399,
+      "category": "Kids Magic",
+      "image": "https://pngimg.com/uploads/book/book_PNG2113.png",
+      "stock": 20,
+      "rating": 4.5
+    },
+    {
+      "id": "6",
+      "title": "Advanced Card Tricks",
+      "author": "Chris Angel",
+      "price": 799,
+      "category": "Card Magic",
+      "image": "https://pngimg.com/uploads/book/book_PNG51078.png",
+      "stock": 9,
+      "rating": 4.8
+    },
+    {
+      "id": "7",
+      "title": "Magic Stage Secrets",
+      "author": "Harry Black",
+      "price": 650,
+      "category": "Stage Magic",
+      "image": "https://pngimg.com/uploads/book/book_PNG51075.png",
+      "stock": 14,
+      "rating": 4.6
+    },
+    {
+      "id": "8",
+      "title": "Close Up Magic",
+      "author": "Magic Sam",
+      "price": 549,
+      "category": "Close Up",
+      "image": "https://pngimg.com/uploads/book/book_PNG2118.png",
+      "stock": 16,
+      "rating": 4.7
+    },
+    {
+      "id": "9",
+      "title": "Master of Illusions",
+      "author": "Robert Houdin",
+      "price": 999,
+      "category": "Illusion",
+      "image": "https://pngimg.com/uploads/book/book_PNG51082.png",
+      "stock": 5,
+      "rating": 5
+    },
+    {
+      "id": "10",
+      "title": "Comedy Magic Tricks",
+      "author": "Funny Magic",
+      "price": 450,
+      "category": "Comedy Magic",
+      "image": "https://pngimg.com/uploads/book/book_PNG2114.png",
+      "stock": 22,
+      "rating": 4.4
+    }
+  ],
+  "cart": [],
+  "orders": [
+    {
+      "customer": {
+        "name": "Niteesh Kanna",
+        "phone": "6374942976",
+        "address": "74,pattagasallianvillai,kottar post,nagercoil",
+        "payment": "UPI Payment"
+      },
+      "items": [
+        {
+          "id": "1",
+          "title": "Magic Performance Guide",
+          "author": "Niteesh",
+          "price": 499,
+          "category": "Magic",
+          "image": "https://pngimg.com/uploads/book/book_PNG2111.png",
+          "stock": 10,
+          "rating": 4.8,
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "title": "Illusion Secrets",
+          "author": "David Blaine",
+          "price": 699,
+          "category": "Illusion",
+          "image": "https://pngimg.com/uploads/book/book_PNG51090.png",
+          "stock": 15,
+          "rating": 4.9,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 1198,
+      "status": "Order Placed",
+      "date": "6/5/2026, 3:43:45 pm",
+      "id": "7xpZDRNxOV4"
+    },
+    {
+      "customer": {
+        "name": "jack",
+        "phone": "3535344325352",
+        "address": "segeth",
+        "payment": "Cash on Delivery"
+      },
+      "items": [
+        {
+          "id": "1",
+          "title": "Magic Performance Guide",
+          "author": "Niteesh",
+          "price": 499,
+          "category": "Magic",
+          "image": "https://pngimg.com/uploads/book/book_PNG2111.png",
+          "stock": 10,
+          "rating": 4.8,
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "title": "Illusion Secrets",
+          "author": "David Blaine",
+          "price": 699,
+          "category": "Illusion",
+          "image": "https://pngimg.com/uploads/book/book_PNG51090.png",
+          "stock": 15,
+          "rating": 4.9,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 1198,
+      "status": "Order Placed",
+      "date": "5/6/2026, 4:10:33 PM",
+      "id": "zEJQdSg8b3g"
+    },
+    {
+      "customer": {
+        "name": "ergrevfd",
+        "phone": "233453546",
+        "address": "dsgrdvfd",
+        "payment": "Cash on Delivery"
+      },
+      "items": [
+        {
+          "id": "4",
+          "title": "Mentalism Master",
+          "author": "Derren Brown",
+          "price": 899,
+          "category": "Mentalism",
+          "image": "https://pngimg.com/uploads/book/book_PNG51084.png",
+          "stock": 8,
+          "rating": 5,
+          "quantity": 1
+        },
+        {
+          "id": "5",
+          "title": "Kids Magic Show",
+          "author": "Junior Magic",
+          "price": 399,
+          "category": "Kids Magic",
+          "image": "https://pngimg.com/uploads/book/book_PNG2113.png",
+          "stock": 20,
+          "rating": 4.5,
+          "quantity": 1
+        },
+        {
+          "id": "6",
+          "title": "Advanced Card Tricks",
+          "author": "Chris Angel",
+          "price": 799,
+          "category": "Card Magic",
+          "image": "https://pngimg.com/uploads/book/book_PNG51078.png",
+          "stock": 9,
+          "rating": 4.8,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 2097,
+      "status": "Order Placed",
+      "date": "5/6/2026, 4:16:26 PM",
+      "id": "GI-7TVjSV_0"
+    },
+    {
+      "customer": {
+        "name": "ggggggg",
+        "phone": "334454353",
+        "address": "dggd grrythrgtrgv",
+        "payment": "UPI Payment"
+      },
+      "items": [
+        {
+          "id": "4",
+          "title": "Mentalism Master",
+          "author": "Derren Brown",
+          "price": 899,
+          "category": "Mentalism",
+          "image": "https://pngimg.com/uploads/book/book_PNG51084.png",
+          "stock": 8,
+          "rating": 5,
+          "quantity": 2
+        }
+      ],
+      "totalAmount": 1798,
+      "status": "Order Placed",
+      "date": "5/8/2026, 10:34:33 AM",
+      "id": "VWPhXeUGZ6g"
+    },
+    {
+      "customer": {
+        "name": "Niteesh Kanna",
+        "phone": "4444976839384",
+        "address": "street location with control",
+        "payment": "UPI Payment"
+      },
+      "items": [
+        {
+          "id": "1",
+          "title": "Magic Performance Guide",
+          "author": "Niteesh",
+          "price": 499,
+          "category": "Magic",
+          "image": "https://pngimg.com/uploads/book/book_PNG2111.png",
+          "stock": 10,
+          "rating": 4.8,
+          "quantity": 4
+        },
+        {
+          "id": "2",
+          "title": "Illusion Secrets",
+          "author": "David Blaine",
+          "price": 699,
+          "category": "Illusion",
+          "image": "https://pngimg.com/uploads/book/book_PNG51090.png",
+          "stock": 15,
+          "rating": 4.9,
+          "quantity": 4
+        },
+        {
+          "id": "3",
+          "title": "Street Magic Tricks",
+          "author": "Dynamo",
+          "price": 599,
+          "category": "Street Magic",
+          "image": "https://pngimg.com/uploads/book/book_PNG2116.png",
+          "stock": 12,
+          "rating": 4.7,
+          "quantity": 4
+        },
+        {
+          "id": "8",
+          "title": "Close Up Magic",
+          "author": "Magic Sam",
+          "price": 549,
+          "category": "Close Up",
+          "image": "https://pngimg.com/uploads/book/book_PNG2118.png",
+          "stock": 16,
+          "rating": 4.7,
+          "quantity": 5
+        }
+      ],
+      "totalAmount": 9933,
+      "status": "Order Placed",
+      "date": "5/18/2026, 11:51:35 AM",
+      "id": "Ta6mo64uep4"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,127 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌈 GLOBAL BODY STYLE */
+@layer base {
+  body {
+    @apply font-sans;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #e0f2fe, #bae6fd, #93c5fd);
+    background-size: 300% 300%;
+    animation: gradientMove 12s ease infinite;
+    overflow-x: hidden;
+    position: relative;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* 🔮 FLOATING BACKGROUND GLOW */
+@layer components {
+  body::before,
+  body::after {
+    content: "";
+    position: fixed;
+    border-radius: 9999px;
+    filter: blur(100px);
+    opacity: 0.4;
+    z-index: -1;
+  }
+
+  body::before {
+    width: 300px;
+    height: 300px;
+    background: #38bdf8;
+    top: 10%;
+    left: 5%;
+    animation: float1 8s ease-in-out infinite;
+  }
+
+  body::after {
+    width: 350px;
+    height: 350px;
+    background: #7dd3fc;
+    bottom: 10%;
+    right: 5%;
+    animation: float2 10s ease-in-out infinite;
+  }
+}
+
+/* ✨ GLOBAL UTILITIES */
+@layer utilities {
+
+  /* Fade Up Animation */
+  .animate-fadeUp {
+    animation: fadeUp 0.7s ease forwards;
+  }
+
+  /* Button Glow Hover */
+  .btn-glow {
+    @apply relative overflow-hidden transition-all duration-300;
+  }
+
+  .btn-glow:hover {
+    transform: translateY(-3px) scale(1.03);
+  }
+
+  .btn-glow::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 0;
+    background: rgba(255,255,255,0.3);
+    border-radius: 9999px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    transition: width 0.5s, height 0.5s;
+  }
+
+  .btn-glow:hover::after {
+    width: 200px;
+    height: 200px;
+  }
+
+  /* Input Focus Effect */
+  .input-animate {
+    @apply transition-all duration-300;
+  }
+
+  .input-animate:focus {
+    @apply outline-none;
+    box-shadow: 0 0 10px rgba(59,130,246,0.6);
+    transform: scale(1.02);
+  }
+}
+
+/* 🌊 KEYFRAMES */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes float1 {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-40px); }
+}
+
+@keyframes float2 {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(40px); }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
